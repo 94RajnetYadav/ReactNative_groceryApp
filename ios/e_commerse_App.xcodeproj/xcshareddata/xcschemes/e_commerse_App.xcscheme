@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "e_commerse_App.app"
-               BlueprintName = "e_commerse_App"
-               ReferencedContainer = "container:e_commerse_App.xcodeproj">
+               BuildableName = "grocery_app.app"
+               BlueprintName = "grocery_app"
+               ReferencedContainer = "container:grocery_app.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "e_commerse_AppTests.xctest"
-               BlueprintName = "e_commerse_AppTests"
-               ReferencedContainer = "container:e_commerse_App.xcodeproj">
+               BuildableName = "grocery_appTests.xctest"
+               BlueprintName = "grocery_appTests"
+               ReferencedContainer = "container:grocery_app.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "e_commerse_App.app"
-            BlueprintName = "e_commerse_App"
-            ReferencedContainer = "container:e_commerse_App.xcodeproj">
+            BuildableName = "grocery_app.app"
+            BlueprintName = "grocery_app"
+            ReferencedContainer = "container:grocery_app.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "e_commerse_App.app"
-            BlueprintName = "e_commerse_App"
-            ReferencedContainer = "container:e_commerse_App.xcodeproj">
+            BuildableName = "grocery_app.app"
+            BlueprintName = "grocery_app"
+            ReferencedContainer = "container:grocery_app.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

@@ -24,7 +24,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     window = UIWindow(frame: UIScreen.main.bounds)
 
     factory.startReactNative(
-      withModuleName: "e_commerse_App",
+      withModuleName: "grocery_app",
       in: window,
       launchOptions: launchOptions
     )
