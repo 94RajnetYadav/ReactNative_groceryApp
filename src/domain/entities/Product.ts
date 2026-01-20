@@ -3,6 +3,13 @@ export interface Product {
   name: string;
   price: number;
   weight: string;
-  image: any;
+  image: String;
   isFavorite: boolean;
+  qty: number;
+}
+
+export interface Categories {
+  id: string;
+  title: string;
+  icon: String;
 }

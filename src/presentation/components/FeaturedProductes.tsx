@@ -31,7 +31,11 @@ export const FeaturedProductes = {
           />
         </TouchableOpacity>
 
-        <Image source={item.image} style={styles.image} resizeMode="contain" />
+        <Image
+          source={{ uri: item.image }}
+          style={styles.image}
+          resizeMode="contain"
+        />
 
         <Text style={styles.price}>${item.price}</Text>
         <Text style={styles.name}>{item.name}</Text>
@@ -90,7 +94,7 @@ const styles = StyleSheet.create({
     top: 10,
     right: 10,
   },
-  image: { width: '100%', height: 100 },
+  image: { width: '100%', height: 100, borderRadius: 40, overflow: 'hidden' },
   price: { color: 'green', fontWeight: '700', paddingTop: 8 },
   name: { fontWeight: '600' },
   weight: { color: '#777' },

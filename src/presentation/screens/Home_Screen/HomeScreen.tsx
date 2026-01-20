@@ -1,19 +1,35 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { View, StyleSheet, Image, FlatList } from 'react-native';
 import { AppColors } from '../../../core/theme/Colors';
 import { SearchBar } from '../../components/SearchBar';
-import { useHomeViewModel } from '../../viewmodels/HomeViewModel';
 import { HomeRepositoryImpl } from '../../../data/repositories/HomeRepositoryImpl';
-import { GetHomeDataUseCase } from '../../../domain/usecases/GetHomeDataUseCase';
-import { CategoryHeader } from '../../components/CategoryItem';
 import { FeaturedProductes } from '../../components/FeaturedProductes';
 import { BANNERIMAGE } from '../../../utils/Images';
+import {
+  fetchCategories,
+  fetchFeaturedProducts,
+} from '../../redux/slices/homeSlice';
+import type { RootState, AppDispatch } from '../../redux/store';
+import { useSelector, useDispatch } from 'react-redux';
+import { GetFeaturedProductsUseCase } from '../../../domain/usecases/GetFeaturedProductsUseCase';
+import { CategoryHeader } from '../../components/CategoryItem';
+import { GetCategoriesUseCase } from '../../../domain/usecases/GetCategoriesUseCase';
 
 const repo = new HomeRepositoryImpl();
-const useCase = new GetHomeDataUseCase(repo);
-
+const useCase = new GetFeaturedProductsUseCase(repo);
+const categoryUseCase = new GetCategoriesUseCase(repo);
 const HomeScreen = () => {
-  const { categories, products } = useHomeViewModel(useCase);
+  // const { categories, products } = useHomeViewModel(useCase);
+
+  const dispatch = useDispatch<AppDispatch>();
+  const { products, categories } = useSelector(
+    (state: RootState) => state.home,
+  );
+
+  useEffect(() => {
+    dispatch(fetchFeaturedProducts(useCase));
+    dispatch(fetchCategories(categoryUseCase));
+  }, []);
 
   return (
     <FlatList
